@@ -17,6 +17,7 @@ These mods improve FPS, reduce lag, and optimize memory usage:
 These mods improve how Minecraft looks without changing the game mechanics:  
 - [Iris](https://modrinth.com/mod/YL57xq9U) – Adds shader support for enhanced graphics.  
 - [BetterF3](https://modrinth.com/mod/8shC1gFX) – Customizes the F3 debug screen.  
+- [Athena](https://modrinth.com/mod/b1ZV3DIJ) – A model loader with built-in **connected textures** and **performance optimizations**.  
 - [Enhanced Block Entities](https://modrinth.com/mod/OVuFYfre) – Optimizes tile entities for better FPS and smoother visuals.  
 - [Model Gap Fix](https://modrinth.com/mod/QdG47OkI) – Fixes gaps in block models for a seamless look.  
 - [Zoomify](https://modrinth.com/mod/w7ThoJFB) – Adds a configurable zoom function.  
@@ -66,7 +67,6 @@ Mods that assist with debugging and mod management:
 
 ## 🧩 **Miscellaneous Mods**  
 Other useful mods that don’t fit into a specific category:  
-- [Athena](https://modrinth.com/mod/b1ZV3DIJ) – Enhances mod compatibility.  
 - [Balm](https://modrinth.com/mod/MBAkmtvl) – A modding library required for certain mods.  
 - [Collective](https://modrinth.com/mod/e0M1UDsY) – A helper mod for multiple mods.  
 - [Forge Config API Port](https://modrinth.com/mod/ohNO6lps) – Provides Forge-like config support for Fabric/Quilt.  
