@@ -44,7 +44,7 @@ These mods work automatically but can be fine-tuned by editing:
 ### **Shaders (Iris Shaders)**  
 To use shaders:  
 1. Install **Iris** from the Modrinth page.  
-2. Download shaders from [https://shadersmods.com/](https://shadersmods.com/).  
+2. Download shaders from [https://modrinth.com/shaders/](https://modrinth.com/shaders/).  
 3. Place the shader `.zip` file into **`.minecraft/shaderpacks/`**.  
 4. Select the shader in **Video Settings > Shader Packs**.  
 
